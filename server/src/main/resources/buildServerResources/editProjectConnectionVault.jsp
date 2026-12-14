@@ -256,7 +256,11 @@
 </bs:dialog>
 <script>
     $j('#OAuthConnectionDialog .popupSaveButtonsBlock .testConnectionButton').remove();
-    $j("#vaultTestConnectionButton").appendTo($j('#OAuthConnectionDialog .popupSaveButtonsBlock')[0]);
+    if ($j('#OAuthConnectionDialog .popupSaveButtonsBlock > .dialogActions').length) {
+        $j("#vaultTestConnectionButton").prependTo($j('#OAuthConnectionDialog .popupSaveButtonsBlock')[0]);
+    } else {
+        $j("#vaultTestConnectionButton").appendTo($j('#OAuthConnectionDialog .popupSaveButtonsBlock')[0]);
+    }
     BS.Vault = {
         onAuthChange: function(element) {
             $j('.auth-container').hide();
