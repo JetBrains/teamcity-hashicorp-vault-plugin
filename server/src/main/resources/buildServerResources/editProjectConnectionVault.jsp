@@ -96,7 +96,7 @@
                         <span class="smallNote">The ID can be used in TeamCity parameters and to identify this connection if multiple Vault connections exist</span>
                     </c:when>
                     <c:otherwise>
-                        <label style="word-break: break-all;">${connectionId}</label>
+                        <label style="word-break: break-all;"><c:out value="${connectionId}"/></label>
                     </c:otherwise>
                 </c:choose>
             </td>
@@ -112,7 +112,7 @@
                         <span class="smallNote">The ID can be used in TeamCity parameters and to identify this connection if multiple Vault connections exist</span>
                     </c:when>
                     <c:otherwise>
-                        <label style="word-break: break-all;">${connectionId}</label>
+                        <label style="word-break: break-all;"><c:out value="${connectionId}"/></label>
                     </c:otherwise>
                 </c:choose>
             </td>
